@@ -1,0 +1,5 @@
+Add the following meta tag to your web/index.html inside the <head> section:
+
+<meta name="google-signin-client_id" content="YOUR_CLIENT_ID.apps.googleusercontent.com">
+
+Replace YOUR_CLIENT_ID with your actual Google OAuth client ID from the Google Cloud Console.
